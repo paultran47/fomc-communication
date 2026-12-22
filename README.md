@@ -44,9 +44,11 @@ communication.
 
 ## Current Communication Collected
 
-* FOMC official statements from May 1999 through Sep 2026 (scheduled and unscheduled).
+* FOMC official statements from May 1999 through Dec 2026 (scheduled and unscheduled).
 
 * FOMC alternative statements cleaned and provided from Amy Handlan from Feb 2005 through Dec 2017.
+
+* FOMC press conference opening remarks from Apr 2011 through Dec 2026.
 
 * Fed Chair and Vice-Chair policy-relevant speeches from Feb 1996 through Nov 2019 (not public yet).
 
